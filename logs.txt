@@ -1,0 +1,4 @@
+2026-12-05 17:08:14,797 - INFO - Tarea creada: Comida familiar
+2026-12-05 17:09:59,622 - INFO - Tarea creada: Cuarta tarea
+2026-12-05 17:14:38,910 - WARNING - Intento de acceso con token erróneo
+2026-12-05 17:14:45,579 - INFO - Tarea eliminada: 4
